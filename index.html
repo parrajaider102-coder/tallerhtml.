@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Conexión con el archivo CSS externo -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Bienvenido a Mi Página Web</h1>
+        <p>Aplicando HTML, CSS, JavaScript y Bootstrap</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <div class="container mt-4">
+        <h2>Formulario de Contacto</h2>
+        <form>
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre:</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre">
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Correo electrónico:</label>
+                <input type="email" class="form-control" id="email" placeholder="ejemplo@correo.com">
+            </div>
+            <button type="button" class="btn btn-custom" onclick="mostrarMensaje()">Enviar</button>
+        </form>
+        <div id="mensaje" class="mt-3"></div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 - Proyecto de Evidencia SENA</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://jsdelivr.net"></script>
+    <!-- Conexión con el archivo JavaScript propio -->
+    <script src="script.js"></script>
+</body>
+</html>
